@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fairway — score a round together, even when you are holes apart</title>
+<meta name="description" content="Live golf scoring for iPhone. Share a six-character code and everyone's scores land as they post them, even when your group is on the 7th and theirs is on the 3rd. Real course data, every format, no account.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+	<span class="mark" aria-hidden="true"></span>
+	<h1>Fairway</h1>
+	<nav class="sub">
+		<a href="support/">Support</a>
+		<a href="privacy/">Privacy</a>
+	</nav>
+</header>
+
+<p class="lede">Score a round together, even when you are holes apart.</p>
+
+<p>Group scoring apps assume everyone is standing on the same tee. Real golf does
+not work like that — you are on the 7th, the pair behind you is on the 3rd, and
+somebody joined at the turn. Fairway is built around that from the ground up:
+there is no shared turn, nobody advances the group, and no one waits.</p>
+
+<div class="shots">
+	<figure>
+		<img src="screenshots/01-live.png" alt="The live leaderboard for a round at Sandpiper Links. The round code XPY76C sits at the top with a share button. Four players are listed: You at 5 under thru 8, Ana at 2 under thru 3, Cass level thru 9, and Bear at 3 over thru 5. A note underneath reads: the group is spread across 6 holes, thru 3 to thru 9.">
+		<figcaption>Everyone, wherever they are</figcaption>
+	</figure>
+	<figure>
+		<img src="screenshots/02-scorecard.png" alt="Entering a score on the 8th at Sandpiper Links, a 428 yard par 4 with stroke index 4 and one shot received. A large red 3 is shown, labelled birdie, with a row of quick scores from 2 to 7 and the 3 selected. Below, putts, tee shot and green in regulation. At the bottom, the round stands at 7 under thru 8.">
+		<figcaption>One hole at a time</figcaption>
+	</figure>
+	<figure>
+		<img src="screenshots/03-allcards.png" alt="Every card side by side as a grid. Hole numbers and pars run across the top, and each player has a row. You has scores on holes 1 to 8, Ana on 1 to 3, Bear on 1 to 5, Cass on 1 to 9. Unplayed holes show a faint dot rather than a zero.">
+		<figcaption>Every card, hole by hole</figcaption>
+	</figure>
+</div>
+
+<h2>How it works</h2>
+
+<ul>
+	<li><strong>Start a round, share the code.</strong> Six characters, read out
+	across a tee box or texted to the group —
+	<span class="code"><span>X</span><span>P</span><span>Y</span><span>7</span><span>6</span><span>C</span></span>.
+	Anyone can join with it, at any point in the round.</li>
+	<li><strong>Join on the 14th if that is where you are.</strong> You get a card
+	starting on the hole you are standing on. The holes behind you stay blank, and
+	they are excluded from every comparison rather than counted as zeroes.</li>
+	<li><strong>Nobody is behind for teeing off late.</strong> Match play, skins
+	and head-to-head run over the holes both sides have actually finished. A player
+	thru 12 against a player thru 3 is level after three — not nine up.</li>
+	<li><strong>Every row says "thru".</strong> A score without that context is
+	meaningless when a group is spread over the course, so it is never hidden.</li>
+</ul>
+
+<h2>Real courses, real numbers</h2>
+
+<p>Search 32,000 courses by name and pick your tee. Par, stroke index and yardage
+come from the published scorecard; course rating and slope come from the tee you
+chose, split by gender where the course publishes both. That is what turns a
+handicap index into strokes on <em>this</em> course, allocated to the holes the
+stroke index says — not spread evenly and not guessed.</p>
+
+<h2>Every format, scored properly</h2>
+
+<ul>
+	<li><strong>Stroke play</strong>, gross and net.</li>
+	<li><strong>Stableford</strong>, standard and modified — where one blow-up
+	costs you a hole rather than the round.</li>
+	<li><strong>Match play</strong>, with dormie and a proper close-out:
+	<strong>3&amp;2</strong>, not "3 up with 2 to play".</li>
+	<li><strong>Skins</strong>, where a halved hole carries and doubles what the
+	next one is worth. A hole is only settled once everyone has played it — two
+	players tied on 4 is not a tie if a third is still over a putt for 3.</li>
+	<li><strong>Team formats</strong> — best ball, best two, aggregate, scramble
+	and alternate shot. Four-ball compares partners on net, because an
+	18-handicap's net 4 losing to a scratch player's gross 4 is not four-ball.</li>
+	<li><strong>More than two sides in match play</strong> becomes a round robin,
+	scored Ryder Cup style.</li>
+</ul>
+
+<h2>Teams you keep</h2>
+
+<p>Your regular fourball, a society, a league. A team has its own code, its own
+roster and its own history, and you can start a round from one in a tap. Separate
+from the format you play that day — a team can play individual stroke play, and
+a scramble can be played by people in no team at all.</p>
+
+<h2>Built for a course with no signal</h2>
+
+<div class="note">
+	<p>Scoring never waits on the network. Every score is written to your iPhone
+	and shown immediately; sending it to the others happens afterwards and is
+	allowed to fail. Walk out of coverage on the 12th, score five holes, and it
+	catches up when you walk back into it.</p>
+</div>
+
+<h2>No account</h2>
+
+<p>There is no sign-in screen. No password, no email, no "continue with" button.
+The app asks for a name once and nothing else, and uses the iCloud account
+already on your iPhone to tell players apart — which is also what stops anyone
+else editing your card.</p>
+
+<h2>Requires</h2>
+
+<p>iOS 18.0 or later, on iPhone. Portrait only. Sharing a round needs iCloud
+switched on; without it, scoring, statistics and every format still work on your
+own phone.</p>
+
+<footer>
+	<p>Questions or problems? See <a href="support/">Support</a>.</p>
+	<p>Course data &copy; OpenStreetMap contributors, ODbL 1.0, via
+	<a href="https://opengolfapi.org">OpenGolfAPI</a>.</p>
+	<p>Copyright &copy; 2026 Zidaan Furniturewala. All rights reserved.</p>
+</footer>
+
+</div>
+</body>
+</html>

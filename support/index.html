@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Fairway</title>
+<meta name="description" content="Help for Fairway, the live golf scoring app for iPhone. How join codes work, why a round needs iCloud, how handicaps are allocated, and how to get in touch.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+	<span class="mark" aria-hidden="true"></span>
+	<h1>Support</h1>
+	<nav class="sub">
+		<a href="../">Fairway</a>
+		<a href="../privacy/">Privacy</a>
+	</nav>
+</header>
+
+<p class="lede">Something not working, or not behaving the way you expected?
+Email <a href="mailto:furniturewala@yahoo.com">furniturewala@yahoo.com</a> and
+you will get a reply.</p>
+
+<h2>Playing together</h2>
+
+<h3>How do I get other people into my round?</h3>
+
+<p>Start the round, then open the <strong>Live</strong> tab. The six-character
+code is at the top, with a share button next to it. They tap <strong>Join with a
+code</strong> on their own phone and type it in. That is the whole process —
+there is nothing to accept and nobody to add.</p>
+
+<h3>Can someone join after we have started?</h3>
+
+<p>Yes, at any point. They get a card that starts on the hole they are standing
+on, and the holes before it stay empty. Those empty holes are not counted as
+zeroes — head-to-head, match play and skins only compare holes both sides have
+actually finished, so joining on the 14th does not put anyone 13 holes down.</p>
+
+<h3>Why does the leaderboard put someone with fewer holes ahead of me?</h3>
+
+<p>Stroke play ranks on where you stand against par right now, and the
+<em>thru</em> count next to every score is the context for it. Someone
+<span class="under">2 under</span> thru 3 is genuinely playing better than
+someone <span class="over">2 over</span> thru 12, even though they have played
+less golf. Nobody is being credited for holes they have not played.</p>
+
+<h3>Their score has not appeared yet</h3>
+
+<p>Scores usually land within about ten seconds. Fairway checks for updates on a
+timer and also gets a nudge from Apple's push service when someone posts — but
+push is unreliable on a golf course, so the timer is what does the real work.
+Pull down on the leaderboard to check immediately.</p>
+
+<p>If nothing arrives at all, the most likely cause is that one of you has iCloud
+switched off. See below.</p>
+
+<h2>iCloud</h2>
+
+<h3>Why does sharing need iCloud?</h3>
+
+<p>Fairway has no accounts and no server of its own. It uses the iCloud account
+already on your iPhone to tell players apart, which is what lets it work without
+ever asking you to sign up — and what stops anyone else editing your card.</p>
+
+<h3>I get a message saying sharing needs iCloud</h3>
+
+<p>Open <strong>Settings</strong>, tap your name at the top, then
+<strong>iCloud</strong>, and make sure you are signed in and iCloud Drive is on.
+Fairway will start syncing on its own; there is nothing to switch on inside the
+app.</p>
+
+<p>Until then, everything except sharing still works: you can score a full round,
+use any format, and keep your statistics. Only the shared leaderboard is
+unavailable.</p>
+
+<h3>I changed my Apple ID and lost my history</h3>
+
+<p>Because there is no account, your identity comes from the iCloud account on
+the phone. Signing into a different one makes you a new player. This is the
+trade-off for never having to create an account, and it cannot be undone from
+inside the app.</p>
+
+<h2>Courses and handicaps</h2>
+
+<h3>My course is not in the list</h3>
+
+<p>Course data comes from OpenGolfAPI, an open database of around 32,000
+courses. Try the club's name without "Golf Club" or "Country Club". If it still
+is not there, email the club's full name and location and it can be raised with
+the data source.</p>
+
+<h3>A course has no tees I can pick</h3>
+
+<p>Fairway only offers tees that publish a course rating and a slope, because
+without both there is no way to turn a handicap index into strokes. A course
+missing them cannot be scored with handicaps, so it is not offered rather than
+being scored wrongly.</p>
+
+<h3>How are my strokes worked out?</h3>
+
+<p>Course handicap is your index multiplied by the slope over 113, plus the
+course rating minus par — the standard World Handicap System formula. The result
+is spread across the holes by stroke index: a handicap of 8 takes a stroke on the
+eight hardest holes, a handicap of 22 takes one everywhere and a second on the
+four hardest, and a plus handicap gives strokes back starting from the easiest
+hole.</p>
+
+<p>Your course handicap is fixed when your card is created. Changing your index
+mid-round would move strokes between holes you have already played, so it does
+not affect a round in progress.</p>
+
+<h3>Why is my net score not gross minus my handicap?</h3>
+
+<p>Part way through a round it only subtracts the strokes falling on holes you
+have actually played. Taking a full eighteen-hole allowance off an eight-hole
+card would credit you for ten holes you have not stood on.</p>
+
+<h2>Scoring</h2>
+
+<h3>Can I fix a score I entered wrong?</h3>
+
+<p>Yes. Swipe back to the hole and change it, on any hole at any time. Clearing a
+score also clears the putts, fairway and green you recorded with it, so a deleted
+hole does not leave orphaned statistics behind.</p>
+
+<h3>Nothing syncs while I am out of signal</h3>
+
+<p>That is expected, and nothing is lost. Scores are written to your phone first
+and shown immediately; sending them happens afterwards. When you walk back into
+coverage they go out on their own — you do not need to reopen the app or
+re-enter anything.</p>
+
+<h3>Who can change my scorecard?</h3>
+
+<p>Only you, on the phone that created it. This is enforced by CloudKit rather
+than by the app, so it holds even for somebody who has your round code.</p>
+
+<h2>Still stuck?</h2>
+
+<p>Email <a href="mailto:furniturewala@yahoo.com">furniturewala@yahoo.com</a>.
+Including your iOS version, the course, and what you expected to happen makes it
+much quicker to sort out.</p>
+
+<footer>
+	<p>Copyright &copy; 2026 Zidaan Furniturewala. All rights reserved.</p>
+</footer>
+
+</div>
+</body>
+</html>

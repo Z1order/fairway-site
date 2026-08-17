@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Fairway</title>
+<meta name="description" content="Privacy policy for Fairway. No account, no analytics, no advertising and no tracking. The only thing that leaves your phone is what a shared round needs: a display name, a handicap index and scores.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+	<span class="mark" aria-hidden="true"></span>
+	<h1>Privacy Policy</h1>
+	<nav class="sub">
+		<a href="../">Fairway</a>
+		<a href="../support/">Support</a>
+	</nav>
+</header>
+
+<p class="lede">Last updated: 17 August 2026</p>
+
+<h2>The short version</h2>
+
+<p>Fairway has no accounts, no analytics, no advertising and no tracking, and it
+contains no third-party SDKs. It does send data off your phone, because a shared
+scorecard cannot work otherwise — but only the things the people you are playing
+with need to see: <strong>a display name, an optional handicap index, and your
+scores</strong>. No email address, no location, no contacts, no advertising
+identifier, and nothing about you beyond what you type into a scorecard.</p>
+
+<h2>Who you are, as far as the app is concerned</h2>
+
+<p>There is no sign-up. The app asks for a name on first launch and nothing
+else — no password, no email address, no phone number.</p>
+
+<p>To tell players apart, Fairway uses an identifier that Apple's CloudKit
+derives from the iCloud account already on your iPhone. It is specific to this
+app, it is not your Apple ID, it does not contain your name or email, and it
+cannot be used to identify you outside Fairway. We never see your Apple ID.</p>
+
+<h2>What leaves your phone, and why</h2>
+
+<p>When you start or join a round, these are written to Apple's iCloud so that
+the other players in that round can see them:</p>
+
+<ul>
+	<li>The display name you chose</li>
+	<li>Your handicap index, if you entered one, and the course handicap derived
+	from it</li>
+	<li>Your score on each hole, and the putts, fairways, greens in regulation and
+	penalties you recorded</li>
+	<li>Which hole you are on, and when you last posted a score</li>
+	<li>The course, tee and format for rounds you create, and the name and roster
+	of teams you create or join</li>
+</ul>
+
+<p>This is stored in Fairway's <em>public</em> CloudKit database, which is how
+somebody who types your round's code can find it without you having to send them
+an invitation. Two consequences worth being plain about:</p>
+
+<ul>
+	<li><strong>Anyone with the six-character code can see that round</strong> —
+	that is the point of the code. Treat it the way you would treat a door code,
+	and share it only with the people you are playing with.</li>
+	<li><strong>We can technically read what is in that database</strong>, in the
+	same way any developer can read their own app's public store. We do not mine
+	it, sell it, share it, or use it for anything other than running the app. But
+	we will not pretend it is invisible to us, because it is not.</li>
+</ul>
+
+<p>Only you can change your own scorecard. Apple's CloudKit enforces this: a
+record can be modified only by the person who created it, so nobody else in your
+round can edit your card — and neither can someone who guessed the code.</p>
+
+<h2>Course lookups</h2>
+
+<p>Searching for a course sends your search term to
+<a href="https://opengolfapi.org">OpenGolfAPI</a>, which returns the scorecard.
+That request carries the text you typed and nothing else — no identifier, no
+account, no location. Course data is provided under the ODbL licence,
+&copy; OpenStreetMap contributors.</p>
+
+<h2>What stays on your phone</h2>
+
+<p>Your name and handicap index are stored in the app's own preferences. Your
+cards, your teams and the courses you have played are kept in a database inside
+the app's private container, so the app works with no signal. If your iPhone
+backs itself up to iCloud or to a computer, that copy is included like any other
+app's, and is covered by
+<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> rather
+than this one.</p>
+
+<h2>What the app does not do</h2>
+
+<ul>
+	<li>It does not use analytics, advertising identifiers, attribution or
+	crash-reporting services.</li>
+	<li>It contains no third-party SDKs of any kind.</li>
+	<li>It does not track you across other apps or websites, and it does not share
+	anything with data brokers.</li>
+	<li>It does not ask for an account, an email address, a password or a phone
+	number.</li>
+	<li>It does not read your location, contacts, calendar, photos, microphone,
+	camera or Apple Health data, and requests no system permission for any of
+	them.</li>
+	<li>It does not sell anything to anyone.</li>
+</ul>
+
+<h2>How long it is kept, and deleting it</h2>
+
+<p>Round and team records stay in iCloud so the round can still be opened later
+by the people who played it. Deleting Fairway from your iPhone removes everything
+held on the device, but it does not by itself remove the cards already shared
+with a round.</p>
+
+<p>If you want your data removed from the shared store, email
+<a href="mailto:furniturewala@yahoo.com">furniturewala@yahoo.com</a> from any
+address with the round code, or the display name and rough date, and it will be
+deleted. There is no account to close, so this is the only step involved.</p>
+
+<h2>Children</h2>
+
+<p>Fairway is rated 4+ and is suitable for all ages. It collects nothing from
+children that it does not collect from anyone else, which is a display name that
+the child chooses and their golf scores. It has no chat, no messaging, no user
+profiles to browse and no way for strangers to contact anybody — a round is only
+reachable by someone who has been given its code.</p>
+
+<h2>Changes to this policy</h2>
+
+<p>If a future version of Fairway collects anything it does not collect today,
+this policy will be updated before that version ships, and the change will be
+described in the app's release notes.</p>
+
+<h2>Contact</h2>
+
+<p>Questions about this policy:
+<a href="mailto:furniturewala@yahoo.com">furniturewala@yahoo.com</a>.</p>
+
+<footer>
+	<p>Copyright &copy; 2026 Zidaan Furniturewala. All rights reserved.</p>
+</footer>
+
+</div>
+</body>
+</html>
